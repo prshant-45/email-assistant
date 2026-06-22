@@ -1,0 +1,19 @@
+﻿# Java / Maven (backend)
+target/
+.mvn/wrapper/maven-wrapper.jar
+*.class
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+# Node / React (frontend)
+node_modules/
+dist/
+.env
+.env.local
+# VS Code
+.vscode/
+# OS files
+.DS_Store
+Thumbs.db
